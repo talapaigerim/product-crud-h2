@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Fri Jan 09 17:47:07 ALMT 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019b-a2cb-d9ea-000001e45ca0 
+on database directory memory:C:\Users\Админ\IdeaProjects\demo\5189048f-250e-4645-ac4e-66ed21fb83a7 with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@1d44bcfa 
+Loaded from file:/C:/Users/%d0%90%d0%b4%d0%bc%d0%b8%d0%bd/.gradle/caches/modules-2/files-2.1/org.apache.derby/derby/10.16.1.1/f9ca2054b3e33ec3f3f19df4a7490352d82de54a/derby-10.16.1.1.jar
+java.vendor=Microsoft
+java.runtime.version=17.0.17+10-LTS
+user.dir=C:\Users\Админ\IdeaProjects\demo
+os.name=Windows 10
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
